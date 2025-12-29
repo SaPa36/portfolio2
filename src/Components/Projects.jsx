@@ -4,30 +4,30 @@ import { motion } from "framer-motion";
 import { Link } from "react-router"; // corrected import
 
 // Import your project images (adjust paths accordingly)
-import peakyMotelImg from "../assets/p-4p-1.png";
-import bookReviewImg from "../assets/p-1p-1.png";
-import busTicketImg from "../assets/p-2p-1.png";
+import hockeyImg from "../assets/hockey1.jpg";
+import bikeImg from "../assets/Bike1.jpg";
+import archImg from "../assets/arch1.jpg";
 
 
 const projects = [
   {
-    id: "peakyMotel",
-    name: "Peaky Motel",
-    image: peakyMotelImg ,
+    id: "hockey",
+    name: "Hockey",
+    image: hockeyImg ,
     shortDescription:
      " This is a motel booking web app where users can register, log in, and explore various room options at Peaky Motel. Users can view detailed information about each room, such as amenities, pricing, and availability. ",
   },
   {
-    id: "bookReview",
-    name: "BookReview",
-    image: bookReviewImg,
+    id: "bike",
+    name: "BikeRide",
+    image: bikeImg,
     shortDescription:
       "This is a book review web app where users can explore various books, read detailed information about each book, and share their reviews. ",
   },
   {
-    id: "busTicket",
-    name: "Bus Ticket",
-    image: busTicketImg,
+    id: "arch",
+    name: "Architecture",
+    image: archImg,
     shortDescription:
       "A bus ticket booking interface that shows available seats, updates the price as seats are selected, and includes a coupon system to apply discounts.",
   },

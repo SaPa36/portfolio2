@@ -17,15 +17,15 @@ import css3 from "../assets/css.png";
 import tailwind from "../assets/tailwind.png";
 import js from "../assets/javaScript.png";
 import react from "../assets/react2.png";
-import firebase from "../assets/firebase.png";
-import express from "../assets/express.png";
-import nodejs from "../assets/node.png";
-import mongo from "../assets/mongo.png";
+// import firebase from "../assets/firebase.png";
+// import express from "../assets/express.png";
+// import nodejs from "../assets/node.png";
+// import mongo from "../assets/mongo.png";
 import daisyui from "../assets/daisyui.jpeg";
-import jwt from "../assets/JWT.png";
-import aftereffects from "../assets/after.png";
+// import jwt from "../assets/JWT.png";
+// import aftereffects from "../assets/after.png";
 import python from "../assets/python.jpeg";
-import Lottie from "lottie-react";
+// import Lottie from "lottie-react";
 
 const skills = [
   { name: "HTML5", img: html5 },
@@ -33,13 +33,13 @@ const skills = [
   { name: "TailwindCSS", img: tailwind },
   { name: "JavaScript", img: js },
   { name: "React", img: react },
-  { name: "Firebase", img: firebase },
-  { name: "Express.js", img: express },
-  { name: "Node.js", img: nodejs },
-  { name: "MongoDB", img: mongo },
+  // { name: "Firebase", img: firebase },
+  // { name: "Express.js", img: express },
+  // { name: "Node.js", img: nodejs },
+  // { name: "MongoDB", img: mongo },
   { name: "DaisyUI", img: daisyui },
-  { name: "JWT", img: jwt },
-  { name: "Af Effects", img: aftereffects },
+  // { name: "JWT", img: jwt },
+  // { name: "Af Effects", img: aftereffects },
   { name: "Python", img: python }
 ];
 

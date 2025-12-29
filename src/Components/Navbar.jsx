@@ -27,7 +27,7 @@ const Navbar = () => {
                         {navItems}
                     </ul>
                 </div>
-                <h1 className='text-[#0E7C66] font-bold text-xl sm:text-3xl'>Nur Sapa </h1>
+                <h1 className='text-[#38BDF8] font-bold text-xl sm:text-3xl'>Meherun Nesa Mishu </h1>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu space-x-3 text-white font-bold menu-horizontal px-1">
@@ -46,7 +46,7 @@ const Navbar = () => {
                         link.click();
                         document.body.removeChild(link);
                     }}
-                    className="btn bg-gradient-to-r from-cyan-700 to-[#0E7C66] 
+                    className="btn bg-gradient-to-r from-cyan-700 to-[#38BDF8] 
     hover:from-cyan-800 hover:to-[#0E7C66] 
     text-white font-bold px-4 py-2 sm:px-8 sm:py-3 
     rounded-full shadow-md transform transition-transform duration-300 ease-in-out 

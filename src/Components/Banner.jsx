@@ -1,8 +1,8 @@
 import React from "react";
 import { FaGithub, FaLinkedin, FaFacebook } from "react-icons/fa";
-import sapa from '../assets/sapa5.jpeg'
+import mishu from '../assets/mishu.jpg'
 import { motion } from "framer-motion";
-import back from '../assets/back2.jpg'
+import back from '../assets/bg-5.webp'
 
 
 
@@ -33,13 +33,13 @@ const Banner = () => {
                     <motion.h1 initial={{ scale: 0 }} animate={{
                         scale: 1,
                         transition: { duration: 2 },
-                    }} className="text-4xl  text-white md:text-5xl font-bold mb-4">Md. Nur Sapa</motion.h1>
+                    }} className="text-4xl  text-white md:text-5xl font-bold mb-4">Meherun Nesa Mishu</motion.h1>
                     <motion.p initial={{ scale: 0 }} animate={{
                         scale: 1,
                         transition: { duration: 2 },
                     }} className="text-lg mb-6 text-white">
-                        I am a  MERN stack developer. I love building professional, beautiful and user-friendly
-                        web applications.
+                        I am a frontend developer. I love building professional, beautiful,
+                         and user-friendly web applications.
                     </motion.p>
                     {/* <ShinyText text="Just some shiny text!" disabled={false} speed={3} className='custom-class' /> */}
 
@@ -48,13 +48,13 @@ const Banner = () => {
                         transition: { duration: 2 },
                     }} className="flex items-center text-white gap-4 mb-6">
                         {/* Social Media Icons */}
-                        <a href="https://github.com/SaPa36" target="_blank" rel="noopener noreferrer">
+                        <a href="https://github.com/Mishu78" target="_blank" rel="noopener noreferrer">
                             <FaGithub size={28} className="hover:text-accent transition" />
                         </a>
-                        {/* <a href="" target="_blank" rel="noopener noreferrer">
+                        <a href="https://www.linkedin.com/in/meherun-mishu-82a530343" target="_blank" rel="noopener noreferrer">
                             <FaLinkedin size={28} className="hover:text-accent transition" />
-                        </a> */}
-                        <a href="https://www.facebook.com/sa.pa.129794" target="_blank" rel="noopener noreferrer">
+                        </a>
+                        <a href="https://www.facebook.com/share/1AGfP6BHQn/" target="_blank" rel="noopener noreferrer">
                             <FaFacebook size={28} className="hover:text-accent transition" />
                         </a>
                     </motion.div>
@@ -84,14 +84,14 @@ const Banner = () => {
                             link.click();
                             document.body.removeChild(link);
                         }}
-                        className="btn bg-gradient-to-r from-cyan-700 to-[#0E7C66] 
+                        className="btn bg-gradient-to-r from-cyan-700 to-[#38BDF8] 
              hover:from-cyan-800 hover:to-[#09044F] 
              text-white font-bold px-4 py-2 sm:px-8 sm:py-3 
              rounded-full shadow-md transform transition-transform duration-300 ease-in-out 
              hover:scale-110 hover:shadow-lg focus:outline-none border-0"
                     >
                         Download Resume
-                    </button> */}
+                    </button> 
                     {/* <button
                         onClick={() => {
                             const link = document.createElement('a');
@@ -119,7 +119,7 @@ const Banner = () => {
                 {/* Right - Profile Image */}
                 <div className="md:w-1/2 flex justify-center">
                     <img
-                        src={sapa} // place your image in public folder
+                        src={mishu} // place your image in public folder
                         alt="Profile"
                         className="w-85 h-85 rounded-full object-cover  border-secondary shadow-2xl shadow-secondary"
                     />

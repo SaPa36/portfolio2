@@ -31,14 +31,14 @@ const Contact = () => {
           FrontEnd
         </motion.span>
 
-        <motion.span
+        {/* <motion.span
           initial={{ opacity: 0, x: 10 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 0.6 }}
           className="absolute hidden sm:block top-8 right-8 bg-gray-800 text-white px-3 py-1 rounded-full text-sm shadow"
         >
           Backend
-        </motion.span>
+        </motion.span> */}
 
         <motion.span
           initial={{ opacity: 0, y: 10 }}
@@ -74,27 +74,28 @@ const Contact = () => {
           <div className="flex items-center justify-center gap-3">
             <FaEnvelope className="text-[#9290C3]" />
             <a href="mailto:imteaz.hossen693@gmail.com" className="hover:underline">
-              nursapa2001@gmail.com
+            meherun2002@gmail.com
+
             </a>
           </div>
           <div className="flex items-center justify-center gap-3">
             <FaPhoneAlt className="text-[#9290C3]" />
-            <a href="tel:+8801621189202" className="hover:underline">
-              +880 1747-392404
+            <a href="tel:+8801643690958" className="hover:underline">
+              +880 1643-690958
             </a>
           </div>
           <div className="flex items-center justify-center gap-3">
             <FaWhatsapp className="text-green-500" />
-            <a href="https://wa.me/8801747392404" target="_blank" rel="noopener noreferrer" className="hover:underline">
+            <a href="https://wa.me/8801643690958" target="_blank" rel="noopener noreferrer" className="hover:underline">
               Chat on WhatsApp
             </a>
           </div>
-          {/* <div className="flex items-center justify-center gap-3">
+          <div className="flex items-center justify-center gap-3">
             <FaLinkedin className="text-blue-500" />
-            <a href="https://www.linkedin.com/in/imteaz-hossen/" target="_blank" rel="noopener noreferrer" className="hover:underline">
+            <a href="https://www.linkedin.com/in/meherun-mishu-82a530343" target="_blank" rel="noopener noreferrer" className="hover:underline">
               LinkedIn Profile
             </a>
-          </div> */}
+          </div>
         </div>
 
         {/* Button */}

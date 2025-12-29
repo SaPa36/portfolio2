@@ -5,14 +5,14 @@ import { FaCode, FaLaptopCode, FaBusinessTime, FaPlane, FaClock } from "react-ic
 
 import img1 from "../assets/react.png";
 import img2 from "../assets/tailwind.png";
-import img3 from "../assets/mongo.png";
-import img4 from "../assets/node.png";
+// import img3 from "../assets/mongo.png";
+// import img4 from "../assets/node.png";
 import img5 from "../assets/html.png";
 import img6 from "../assets/javaScript.png";
 import img7 from "../assets/css.png";
 
 const AboutMe = () => {
-  const images = [img1, img2, img3, img4, img5, img6, img7];
+  const images = [img1, img2,  img5, img6, img7];
 
   // Different scattered positions for each image
   const positions = [
@@ -21,8 +21,8 @@ const AboutMe = () => {
     { top: "35%", left: "10%" },
     { top: "45%", left: "50%" },
     { top: "70%", left: "25%" },
-    { top: "80%", left: "70%" },
-    { top: "40%", left: "80%" },
+    // { top: "80%", left: "70%" },
+    // { top: "40%", left: "80%" },
   ];
 
   return (
@@ -54,13 +54,20 @@ const AboutMe = () => {
             whileInView={{ opacity: 1 }}
             transition={{ delay: 0.2 }}
           >
-            I am a passionate <span className="text-secondary font-semibold">MERN Stack Developer</span>. 
-            Although I explore the full MERN stack, I truly enjoy front-end development bringing ideas to
-             life through clean design, smooth interactions, and modern UI techniques. 
-              I focus on writing clean code, learning new technologies, and
-               improving my problem-solving skills every day. Whether it’s designing responsive UI, 
-               integrating APIs, or managing databases, I enjoy every part of the development process.
-               I’m always excited to take on new challenges, work on meaningful projects, and grow as a developer.
+            I am a passionate Frontend Developer who loves bringing ideas to life
+             through clean design, smooth interactions, and modern UI techniques. 
+             I focus on building responsive, user-friendly interfaces while writing
+              clean and maintainable code. I enjoy learning new technologies and 
+              improving my problem-solving skills every day. Whether it’s designing
+               intuitive UI, optimizing performance, or integrating APIs, I enjoy
+                every part of the frontend development process. I’m always excited
+                 to take on new challenges, work on meaningful projects, and grow as
+                  a developer.
+
+              Beyond coding, I love learning new skills, exploring different areas
+               of technology, and taking on challenges that help me grow both
+                personally and professionally. I enjoy stepping out of my comfort
+                 zone and discovering new ways to improve my work and myself.
           </motion.p>
 
           <motion.p

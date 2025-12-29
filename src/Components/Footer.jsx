@@ -9,9 +9,9 @@ const Footer = () => {
         {/* Logo / Branding */}
         <div className="text-center md:text-left">
           <h2 className="text-2xl font-bold text-[var(--color-secondary)]">
-            Md Nur Sapa
+            Meherun Nesa Mishu
           </h2>
-          <p className="text-sm mt-1">Developed by Md Nur Sapa</p>
+          <p className="text-sm mt-1">Developed by Meherun Nesa Mishu</p>
         </div>
 
         {/* Navigation Links */}
@@ -51,23 +51,23 @@ const Footer = () => {
         {/* Social Media Icons */}
         <div className="flex gap-4 mt-4 md:mt-0">
           <a
-            href="https://github.com/SaPa36"
+            href="https://github.com/Mishu78"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-cyan-400 transition"
           >
             <FaGithub size={24} />
           </a>
-          {/* <a
-            href="https://www.linkedin.com/in/md-imteaz-hossen/"
+          <a
+            href="https://www.linkedin.com/in/meherun-mishu-82a530343"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-cyan-400 transition"
           >
             <FaLinkedin size={24} />
-          </a> */}
+          </a>
           <a
-            href="https://www.facebook.com/sa.pa.129794"
+            href="https://www.facebook.com/share/1AGfP6BHQn/"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-cyan-400 transition"
@@ -79,7 +79,7 @@ const Footer = () => {
 
       {/* Bottom Line */}
       <div className="mt-8 border-t border-white/20 pt-4 text-center text-sm text-white/60">
-        &copy; {new Date().getFullYear()} Md Nur Sapa. All rights reserved.
+        &copy; {new Date().getFullYear()} Meherun Nesa Mishu. All rights reserved.
       </div>
     </footer>
   );

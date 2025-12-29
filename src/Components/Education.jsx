@@ -21,8 +21,8 @@ const educationData = [
   {
     id: 2,
     degree: "Higher Secondary Certificate (HSC)",
-    institution: "BIdeal School and College",
-    location: "Motijhil, Dhaka , Bangladesh",
+    institution: "Ideal School and College",
+    location: "Motijheel, Dhaka , Bangladesh",
     startDate: "2017",
     endDate: "2019",
     cgpa: "5 / 5",

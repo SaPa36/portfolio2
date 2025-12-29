@@ -78,8 +78,8 @@ const Banner = () => {
                     <button
                         onClick={() => {
                             const link = document.createElement('a');
-                            link.href = '/public/CV-1.pdf'; // your PDF file path in public folder
-                            link.download = 'CV-1.pdf';
+                            link.href = '/public/Mishu-portfolio.pdf'; // your PDF file path in public folder
+                            link.download = 'Mishu-portfolio.pdf';
                             document.body.appendChild(link);
                             link.click();
                             document.body.removeChild(link);

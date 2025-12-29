@@ -23,36 +23,38 @@ const projectsDetails = {
       hockey3
     ],
     techStack: [
-      "Javascript",
+      "HTML5",
       "Tailwind CSS",
       "DaisyUI",
-      "React",
-      "Firebase"
+      "CSS3"
     ],
     description:
-      "This is a motel booking web app where users can register, log in, and explore various room options at Peaky Motel. Users can view detailed information about each room, such as amenities, pricing, and availability.",
-    liveLink: "https://mishu-hockey-project.netlify.app/ ",
+      "This project is a modern, responsive e-commerce landing page designed for a hockey equipment retailer. The platform allows clients to browse premium hockey gear—such as sticks, skates, and protective equipment—through a clean and intuitive user interface. The project focuses on high-quality product visualization and a seamless shopping to checkout user flow, ensuring hockey enthusiasts can easily find and purchase the tools they need to improve their game.",
+    liveLink: "https://mishu-hockey.netlify.app/ ",
     githubClient: "https://github.com/Mishu78/B9A3-Hockeys-practice/tree/main",
     
     challenges:
-      "Managing user-selected room information in localStorage and ensuring data persists when the user revisits the app.Handling real-time updates for user preferences and room availability.",
+      "I focused on balancing high-quality product images with fast performance while maintaining a consistent design across devices. By using daisyUI components and Tailwind’s grid system, I simplified complex layouts and kept the code clean.",
     improvements:
-      "Implement a backend with a database to securely store user data and manage authentication.Add features like booking history, payment integration, and admin panel for room management.Enable users to leave reviews and ratings for rooms."
+      "I plan to convert this into a full-stack application with React, adding a real-time shopping cart and secure payments. Future updates will also include a search filter and custom team-colored themes."
   },
   bike: {
     name: "Bike Ride",
     images: [
       bike1,bike2,bike3
     ],
-    techStack: ["React", "Firebase", "Node.js"],
+    techStack: ["HTML5",
+    "Tailwind CSS",
+    "DaisyUI",
+    "CSS3"],
     description:
-      "This is a book review web app where users can explore various books, read detailed information about each book, and share their reviews. The app provides two options for organizing your reading journey — “Read” and “Wishlist.” You can easily add books to either section based on your preference.",
+      "A vibrant, mobile-first landing page designed for cycling enthusiasts to book guided bike tours and rent professional road and mountain bikes. The platform emphasizes high-energy visuals and a clean layout to help riders quickly find routes and gear.",
     liveLink: "https://mishu-biker-zone.netlify.app/",
     githubClient: "https://github.com/Mishu78/biker-zone-resources-practice/tree/main",
     challenges:
-      "Storing user-selected book information in localStorage and ensuring the data persists when the user revisits the web app.",
+      "The main challenge was creating a dynamic-looking layout that stays organized across different screen sizes. I solved this by using Tailwind’s flexbox and grid utilities alongside daisyUI’s responsive components to ensure the Ride Packages look great on both phones and desktops.",
     improvements:
-      "Add a backend with a database to securely store user data and manage authentication.",
+      "I plan to integrate the Google Maps API to show live ride routes and elevation profiles. Future updates will also include a user dashboard built with React to track personal riding stats and previous rental history.",
   },
   arch: {
     name: "Architecture",
@@ -61,18 +63,19 @@ const projectsDetails = {
       
     ],
     techStack: [
-      "JavaScript",
-      "TailwindCSS",
-      "DaisyUI",
+      "HTML5",
+    "Tailwind CSS",
+    "DaisyUI",
+    "CSS3"
     ],
     description:
-      "This project is a bus ticket booking interface where users can view all available seats and select their preferred ones. Each selected seat is added to a price chart, automatically calculating the total cost. A coupon system is also included, allowing users to enter a valid coupon code to receive a discount on the overall price.",
+      "A minimalist, high-end portfolio website for an architecture firm. It showcases large-scale project galleries and floor plans using a modern, grid-based design that mirrors the precision of architectural work.",
     liveLink: "https://mishu-g3-architecture.netlify.app/",
     githubClient: "https://github.com/Mishu78/g3-architects-resources-practice/tree/main",
     challenges:
-      "Managing dynamic seat selection and updating the price in real time. Implementing and validating coupon logic correctly.",
+      "The primary challenge was displaying heavy architectural renders without sacrificing page speed. I addressed this by optimizing image loading and using Tailwind’s aspect-ratio utilities to ensure the design stayed consistent across all screen sizes.",
     improvements:
-      "Add backend support to store bookings. Include user authentication and booking history.",
+      "plan to add 3D model viewing using Three.js so clients can interact with building designs in their browser. Future updates will also include a Dark Mode toggle to highlight different lighting styles in architectural photography.",
   },
  
   

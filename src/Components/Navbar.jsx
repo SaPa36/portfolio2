@@ -40,8 +40,8 @@ const Navbar = () => {
                 <button
                     onClick={() => {
                         const link = document.createElement('a');
-                        link.href = '/public/CV-1.pdf';
-                        link.download = 'CV-1.pdf';
+                        link.href = '/public/Mishu-portfolio.pdf';
+                        link.download = 'Mishu-portfolio.pdf';
                         document.body.appendChild(link);
                         link.click();
                         document.body.removeChild(link);

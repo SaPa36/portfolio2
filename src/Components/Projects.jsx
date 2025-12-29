@@ -15,21 +15,21 @@ const projects = [
     name: "Hockey",
     image: hockeyImg ,
     shortDescription:
-     " This is a motel booking web app where users can register, log in, and explore various room options at Peaky Motel. Users can view detailed information about each room, such as amenities, pricing, and availability. ",
+     " This project is a modern, responsive e-commerce landing page designed for a hockey equipment retailer. The platform allows clients to browse premium hockey gear—such as sticks, skates, and protective equipment—through a clean and intuitive user interface. ",
   },
   {
     id: "bike",
     name: "BikeRide",
     image: bikeImg,
     shortDescription:
-      "This is a book review web app where users can explore various books, read detailed information about each book, and share their reviews. ",
+      "A vibrant, mobile-first landing page designed for cycling enthusiasts to book guided bike tours and rent professional road and mountain bikes. The platform emphasizes high-energy visuals and a clean layout to help riders quickly find routes and gear.",
   },
   {
     id: "arch",
     name: "Architecture",
     image: archImg,
     shortDescription:
-      "A bus ticket booking interface that shows available seats, updates the price as seats are selected, and includes a coupon system to apply discounts.",
+      "A minimalist, high-end portfolio website for an architecture firm. It showcases large-scale project galleries and floor plans using a modern, grid-based design that mirrors the precision of architectural work.",
   },
   
 ];

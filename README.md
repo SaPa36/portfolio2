@@ -1,10 +1,6 @@
-# Imteaz Hossen - Portfolio Website
 
-This is the personal portfolio website of Md. Imteaz Hossen, a passionate Full-Stack Web Developer specializing in MERN stack technologies. The website showcases Imteaz’s projects, skills, education, and contact information.
 
-## Live Demo
 
-Check out the live website here: https://imteaz.netlify.app/
 
 ## Features
 
